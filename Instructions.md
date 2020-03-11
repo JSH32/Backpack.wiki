@@ -68,6 +68,13 @@ server {
 ```
 This should be the content of the file if you did not change the port settings in `.env`
 Change `server_name` to your domain and set the ssl options to your certificate.
-If you do not want to use ssl then change `443 ssl;` to `80;` and remove `ssl_certificate` and `ssl_certificate_key`. Once this is done run this command `ln -s /etc/nginx/sites-available/nekos /etc/nginx/sites-enabled/nekos`, this will create a symlink. Then restart nginx with `systemctl restart nginx`.
+If you do not want to use ssl then follow the additional instructions below
 
+1. Change `443 ssl;` to `80;` 
+2. Remove `ssl_certificate` and `ssl_certificate_key`. 
+Once you are sure that your config is complete run the two commands below
+`ln -s /etc/nginx/sites-available/nekos /etc/nginx/sites-enabled/nekos`
+`systemctl restart nginx`
+
+This is activating the config we just made and restarting nginx
 ---
