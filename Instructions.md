@@ -77,4 +77,5 @@ Once you are sure that your config is complete run the two commands below
 `systemctl restart nginx`
 
 This is activating the config we just made and restarting nginx
+
 ---
