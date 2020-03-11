@@ -156,3 +156,5 @@ This endpoint is for deleting a file. The required headers are `token`, `file`. 
 **https://nekos.cafe/api/admin/delete/user - POST**
 
 This endpoint is for deleting a user and all of the users files. The required headers are `username`, `token`. If this is successful it should return "This user has been deleted"
+
+---
