@@ -1,4 +1,3 @@
-
 # Nekos.cafe API
 **The API for nekos.cafe is pretty simple as long as you know how HTTP works.**
 
@@ -128,11 +127,32 @@ This endpoint is for getting a list of all uploads and users associated with the
 [
   {
     file: "ksjOX5O.png", 
-    username: "delta"
+    username: "user1"
   }, 
   {
     file: "WzeAnNp.js",
-    username: "delta"
+    username: "user2"
   }
 ]
 ```
+
+---
+**https://nekos.cafe/api/admin/list/users - POST**
+
+This endpoint is for getting a list of all users, the required headers are `token`, `query`. Query must be the *EXACT* name of the user. If you want to list all files without a query set query to " " in your request.
+```JS
+[
+  "user1",
+  "user2"
+]
+```
+
+---
+**https://nekos.cafe/api/admin/delete/file - POST**
+
+This endpoint is for deleting a file. The required headers are `token`, `file`. If this was successful it should return a message like "xxxxxxx.png has been deleted!"
+
+---
+**https://nekos.cafe/api/admin/delete/user - POST**
+
+This endpoint is for deleting a user and all of the users files. The required headers are `username`, `token`. If this is successful it should return "This user has been deleted"
