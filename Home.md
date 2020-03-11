@@ -1,1 +1,1 @@
-Welcome to the nekos.cafe wiki!
+<div align="center"><img src="https://i.nekos.cafe/_c9uts9.png"><br><a href="https://github.com/Riku32/nekos.cafe/wiki/API-Docs">API Docs</a> | <a href="https://github.com/Riku32/nekos.cafe/wiki/Instructions">Install Guide</a> | <a href="https://github.com/Riku32/nekos.cafe/wiki/Official-Instance">Official Instance</a></div>
