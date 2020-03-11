@@ -1,4 +1,4 @@
-# Official Instance
+# nekos.cafe
 ### What is nekos.cafe?
 Nekos.cafe is a fast file/image hosting platform  
 We have fast servers, ShareX support, and more!
