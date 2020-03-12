@@ -1,5 +1,5 @@
 ![Banner](https://i.nekos.cafe/_c9uts9.png)
- - [Home](https://github.com/Riku32/nekos.cafe/wiki)
+ - [Home](.)
  - [API Docs](./API-Docs)
  - [Install Guide](./Instructions)
  - [Official Instance](./Official-Instance)
