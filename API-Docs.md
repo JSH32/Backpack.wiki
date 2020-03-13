@@ -10,7 +10,8 @@ This endpoint provides information about the API, such as total files, if invite
   "inviteonly": true,
   "adminreg": false,
   "totalfiles": 63,
-  "uploadURL": "https://i.nekos.cafe/"
+  "uploadURL": "https://i.nekos.cafe/",
+  "maxuploadsize": "100"
 }
 ```
 
